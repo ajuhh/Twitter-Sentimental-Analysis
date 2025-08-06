@@ -1,0 +1,35 @@
+Summary: TweetEval Sentiment Analysis
+
+
+
+Install dependencies via:
+
+pip install torch transformers datasets pandas seaborn matplotlib
+
+
+This Python script performs two main tasks:
+
+Exploratory Data Analysis (EDA):
+Loads the TweetEval sentiment dataset, prints information about sample tweets, and visualizes the class label distribution.
+Tweet Sentiment Analysis:
+Classifies the sentiment of example tweets using a pretrained transformer model fine-tuned for Twitter sentiment.
+
+
+Imports
+
+torch: For tensor operations and model inference.
+pandas, seaborn, matplotlib: For data manipulation and visualization.
+transformers: To load the pretrained model and tokenizer.
+datasets: To load the TweetEval dataset
+
+
+
+Model and Tokenizer Setup
+
+Loads the "cardiffnlp/twitter-roberta-base-sentiment" model and tokenizer once for efficient reuse.
+
+
+Loads the TweetEval "sentiment" split.
+Shows the number of training examples.
+Prints 5 random tweets with their sentiment labels.
+Plots a bar chart showing how many tweets belong to each class.
